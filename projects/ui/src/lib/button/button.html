@@ -1,0 +1,9 @@
+<button
+  [class]="'btn btn--' + variant + ' btn--' + size"
+  [disabled]="disabled || loading"
+>
+  @if (loading) {
+    <span class="btn__spinner"></span>
+  }
+  <ng-content></ng-content>
+</button>

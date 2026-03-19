@@ -1,0 +1,36 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: var(--radius-base, 6px);
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity .15s, background .15s;
+}
+
+.btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.btn--primary   { background: var(--color-primary, #1A73E8); color: #fff; }
+.btn--secondary { background: var(--color-secondary, #F5F5F5); color: var(--color-text, #333); }
+.btn--danger    { background: var(--color-danger, #D32F2F); color: #fff; }
+
+.btn--sm { padding: 6px 12px;  font-size: 13px; }
+.btn--md { padding: 10px 20px; font-size: 14px; }
+.btn--lg { padding: 14px 28px; font-size: 16px; }
+
+.btn__spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
